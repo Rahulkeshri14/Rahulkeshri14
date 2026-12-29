@@ -1,4 +1,4 @@
-# Hi, I'm Rahul Kumar 👋
+# Hi, I'm Rahul Kumar 
 
 ### Python Developer | Computer Science Graduate | Aspiring Data Professional
 
